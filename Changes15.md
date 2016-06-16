@@ -10,4 +10,14 @@ V1.5 introduces a number of features and interfaces to help better take advantag
 * User Validation API
 
 #####Full Changelog:
-`+`Added fields to the pushover required for Emergency messages: `retry`, `expire`, and `callbackURL`.
+`+`Added fields to the pushover message required for Emergency priority messages: `retry`, `expire`, and `callbackURL`.
+
+`+` Added new return object Response to suplement the simpler Status. Response includes many other fields other than status code and ID to help know more about the interaction with the API. *Required for Emergency Priority messages for receipt field* 
+
+`+` Added new return object Recipt for use when checking Emergency Priority message confirmations or expiration.
+
+`+` New request calls to:
+* push and return Response 
+* verify user
+* request emergency message status
+* cancel emergency message
