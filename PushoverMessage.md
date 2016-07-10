@@ -10,7 +10,7 @@ Hash API key for your application. This should be found on the application setti
 `String getUserId()`  
 user/group key ideitifing the recepient(s)
 
-**device**
+**device**  
 `String getDevice()`  
 If using a users key (not group) send message to only one specific device. If not set alert all devices on account.
 
@@ -34,11 +34,11 @@ A readable name for the URL rather than display the http(s) link
 `MessagePriority getPriority()`   
 Priority of the message range from -2 to 2, use the MessagePriority enum to make things simpler to read 
 
-**timestamp**
+**timestamp**  
 `Long getTimestamp()`  
 Unix timestamp that will set a time in the message rather than time of API call
     
-**sound**
+**sound**  
 `String getSound()`  
 The sound to play on the users device. Overrides their default sound. List of sounds can be requested via api
 
@@ -51,5 +51,5 @@ Required for emergency (2) priority messages only, specifies how frequently to r
 Required for emergency (2) priority messages only. Sets how long until the pushover system stops trying to send to the user(s). System uses smaller of specified or 86440 seconds (24 hours) 
     
 **emergencyCallbackUrl**
-`String getEmergencyCallbackUrl()`
+`String getEmergencyCallbackUrl()`  
 A callback url that Pushover servers will call when a user acknowledges an emergency.
