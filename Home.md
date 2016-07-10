@@ -23,14 +23,14 @@ To be able to send any messages a Rest API Client must be created
 This client holds an Apache HttpClient object used to reach the Pushover servers and a cache of all known sounds (provided the getSounds call is used, optional). 
 
 ##### Creating a message
-[[PushoverMessages|PushoverMessages]] are generally created through the [[PushoverMessage Builder|PushoverMessageBuilder]]. 
+[[PushoverMessages|PushoverMessage]] are generally created through the [[PushoverMessage Builder|PushoverMessageBuilder]]. 
 
 	PushoverMessage msg = PushoverMessage.builderWithApiToken("MY_APP_API_TOKEN")
       .setUserId("USER_ID_TOKEN")
       .setMessage("testing!")
       .build()
 
-The above message is the bare minimum required by the Pushover API. [[Other Parameters|PushoverMessages]] can be added to augment the message and take advantage of the full abilities of the service.
+The above message is the bare minimum required by the Pushover API. [[Other Parameters|PushoverMessage]] can be added to augment the message and take advantage of the full abilities of the service.
 
 ##### Sending the message
 Once a PushoverMessage has been created a simple call through the client will return the basic [[Status|Status]] of the message. 
