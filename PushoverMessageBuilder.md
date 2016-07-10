@@ -33,11 +33,11 @@ Once the builder has been started the builder is finished with the standard `bui
     	(required on push notifications, optional others) - your message body to be set
     	
 #####Priority:
-Message priority is an optional field with the system and pushover4j defaulting to 'Normal' priority. However if setting priority to 'Emergency' two other fields become required.  
+[[Message priority|MessagePriority]] is an optional field with the system and pushover4j defaulting to 'Normal' priority. However if setting priority to 'Emergency' two other fields become required.  
 
     setPriority(MessagePriority priority);
     	(recommended) - see MessagePriority^ options for different levels supported
-<sup>^ MessagePriority supported levels.</sup>
+<sup>^ [[MessagePriority|MessagePriority]] supported levels.</sup>
    
 *When Priority == Emergency the following must be set*
  	
