@@ -9,7 +9,7 @@ Pushover4J currently supports the following PushoverAPIs:
 * [Receipt API](https://pushover.net/api#receipt)
 	* Callbacks are not natively part of the api since they are not part of the call/response model implemented by Pushover4J. 
 
-Currently all priority levels (including [[Emergency|EmergencyMessage]] are supported. The latest sound list can be also updated from Pushovers sound api. 
+Currently all priority levels (including [[Emergency|EmergencyMessage]]) are supported. The latest sound list can be also updated from Pushovers sound api. 
 
 ### Sending a message
 The main page has a basic example repeated here but sending a message requires 1 initial setup step and 2 instance steps to alert a user via the service. 
